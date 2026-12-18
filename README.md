@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://mintwyz.github.io/"><img src="https://img.shields.io/badge/Personal_Web-mintwyz.github.io-1d4ed8?style=flat&logo=googlechrome&logoColor=white" alt="Personal Website" /></a>
+  <a href="https://scholar.google.com/citations?user=9bkjL1MAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-Yuzhe_Wang-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
   <a href="mailto:yu221774@mail.ustc.edu.cn"><img src="https://img.shields.io/badge/Email-yu221774@mail.ustc.edu.cn-2563eb?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/openrse"><img src="https://img.shields.io/badge/Open_Source-OpenRSE-0f172a?style=flat&logo=github&logoColor=white" alt="OpenRSE" /></a>
   <a href="https://mintwyz.github.io/assets/files/Yuzhe_Wang_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-475569?style=flat&logo=adobeacrobatreader&logoColor=white" alt="CV PDF" /></a>
